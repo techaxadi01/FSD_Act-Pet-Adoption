@@ -1,3 +1,50 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+*.local
+
+# Environment
+.env
+.env*.local
+!.env.example
+*.pem
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+coverage/
+.nyc_output/
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.user
